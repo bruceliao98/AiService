@@ -1,0 +1,20 @@
+# build output
+backend/target/
+frontend/node_modules/
+frontend/dist/
+
+# bundled maven distribution & local logs
+tools/apache-maven-*/
+tools/*.log
+tools/*.txt
+tools/*.json
+tools/maven.zip
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
